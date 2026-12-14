@@ -3,485 +3,215 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>
-SAHAN
-</title>
+<title>SAHINIA - UTILISATEUR</title>
 <style>
-* {
-box-sizing: border-box;
-font-family: Arial, sans-serif;
-}
-body {
-background: #0a0a0a;
-color: #fff;
-margin: 0;
-padding: 0;
-padding-bottom: 90px;
-}
-.icon {
-width: 22px;
-height: 22px;
-display: inline-block;
-flex-shrink: 0;
-}
-.icon-big {
-width: 32px;
-height: 32px;
-display: inline-block;
-}
-.icon-box {
-width: 42px;
-height: 42px;
-border: 1px solid #1f1f1f;
-border-radius: 12px;
-display: flex;
-align-items: center;
-justify-content: center;
-background: #111;
-flex-shrink: 0;
-}
-.top {
-position: sticky;
-top: 0;
-background: #0a0a0a;
-border-bottom: 1px solid #1f1f1f;
-padding: 14px 16px;
-display: flex;
-justify-content: space-between;
-align-items: center;
-z-index: 10;
-}
-.logo {
-display: flex;
-align-items: center;
-gap: 10px;
-}
-.logo-icon {
-width: 38px;
-height: 38px;
-border: 1px solid #2a2a2a;
-border-radius: 11px;
-display: flex;
-align-items: center;
-justify-content: center;
-background: #111;
-}
-.logo b {
-font-size: 20px;
-letter-spacing: 3px;
-}
-.logo span {
-font-size: 10px;
-color: #888;
-letter-spacing: 2px;
-display: block;
-}
-.online {
-border: 1px solid #1f1f1f;
-border-radius: 20px;
-padding: 7px 12px;
-font-size: 12px;
-background: #111;
-display: flex;
-gap: 7px;
-align-items: center;
-}
-.dot {
-width: 8px;
-height: 8px;
-border-radius: 50%;
-background: #00e676;
-display: inline-block;
-}
-.hero {
-margin: 16px;
-border: 1px solid #1f1f1f;
-border-radius: 18px;
-padding: 20px;
-background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
-}
-.hero h1 {
-margin: 0;
-font-size: 22px;
-}
-.hero p {
-color: #999;
-font-size: 13px;
-line-height: 1.5;
-margin: 8px 0 0;
-}
-.stats {
-display: flex;
-gap: 10px;
-margin-top: 16px;
-}
-.stat {
-flex: 1;
-border: 1px solid #1f1f1f;
-border-radius: 12px;
-padding: 12px;
-background: #0a0a0a;
-display: flex;
-gap: 10px;
-align-items: center;
-}
-.stat b {
-font-size: 18px;
-display: block;
-}
-.stat span {
-font-size: 11px;
-color: #888;
-display: block;
-margin-top: 2px;
-}
-.annonce {
-margin: 0 16px 16px;
-border: 1px solid #1f1f1f;
-border-radius: 14px;
-padding: 14px;
-display: flex;
-gap: 12px;
-background: #111;
-align-items: center;
-}
-.card {
-margin: 0 16px 12px;
-border: 1px solid #1f1f1f;
-border-radius: 18px;
-overflow: hidden;
-background: #111;
-}
-.card img {
-width: 100%;
-height: 160px;
-object-fit: cover;
-display: block;
-}
-.card-body {
-padding: 16px;
-}
-.card-body h3 {
-margin: 0;
-font-size: 16px;
-display: flex;
-gap: 10px;
-align-items: center;
-}
-.card-body p {
-color: #999;
-font-size: 13px;
-line-height: 1.4;
-margin: 8px 0;
-}
-.chip {
-border: 1px solid #2a2a2a;
-border-radius: 20px;
-padding: 6px 10px;
-font-size: 12px;
-background: #0a0a0a;
-display: inline-flex;
-gap: 6px;
-align-items: center;
-}
-.btn {
-width: 100%;
-padding: 13px;
-border: none;
-border-radius: 12px;
-background: #fff;
-color: #000;
-font-weight: 700;
-cursor: pointer;
-margin-top: 12px;
-display: flex;
-gap: 8px;
-align-items: center;
-justify-content: center;
-}
-.btn2 {
-width: 100%;
-padding: 13px;
-border: 1px solid #2a2a2a;
-border-radius: 12px;
-background: #1a1a1a;
-color: #fff;
-cursor: pointer;
-margin-top: 10px;
-display: flex;
-gap: 8px;
-align-items: center;
-justify-content: center;
-}
-input {
-width: 100%;
-padding: 12px;
-border: 1px solid #1f1f1f;
-border-radius: 10px;
-background: #0a0a0a;
-color: #fff;
-margin-top: 10px;
-outline: none;
-}
-input:focus {
-border-color: #555;
-}
-.mission {
-margin: 0 16px 10px;
-border: 1px solid #1f1f1f;
-border-radius: 14px;
-padding: 14px;
-display: flex;
-gap: 12px;
-align-items: center;
-background: #111;
-}
-.empty {
-margin: 0 16px;
-border: 1px dashed #1f1f1f;
-border-radius: 14px;
-padding: 25px;
-text-align: center;
-color: #666;
-font-size: 13px;
-line-height: 1.5;
-}
-.nav {
-position: fixed;
-bottom: 0;
-left: 0;
-right: 0;
-background: #0a0a0a;
-border-top: 1px solid #1f1f1f;
-display: flex;
-padding: 10px 0;
-}
-.nav button {
-flex: 1;
-background: none;
-border: none;
-color: #888;
-font-size: 11px;
-cursor: pointer;
-display: flex;
-flex-direction: column;
-gap: 4px;
-align-items: center;
-}
-.nav button.active {
-color: #fff;
-}
-.nav-icon {
-width: 28px;
-height: 28px;
-border: 1px solid #1f1f1f;
-border-radius: 9px;
-display: flex;
-align-items: center;
-justify-content: center;
-background: #111;
-}
-.nav button.active .nav-icon {
-background: #fff;
-color: #000;
-}
-.center {
-max-width: 400px;
-margin: 50px auto;
-padding: 20px;
-text-align: center;
-}
-.center h1 {
-letter-spacing: 4px;
-}
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #0a0a0a; color: #fff; }
+button { cursor: pointer; border: none; }
+input { outline: none; }
+.page { display: none; padding: 16px; animation: fadeUp 0.45s ease; }
+.page.active { display: block; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideRight { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes slideLeft { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes popIn { 0% { transform: scale(0.8); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes pulseDot { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); } 70% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+@keyframes bounceBtn { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes bienvenueMilieu { 0% { opacity: 0; transform: scale(0.7) translateY(30px); } 50% { opacity: 1; transform: scale(1.05) translateY(-5px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+@keyframes logoSpin { 0% { transform: rotate(-10deg) scale(0.8); opacity: 0; } 50% { transform: rotate(5deg) scale(1.1); opacity: 1; } 100% { transform: rotate(0deg) scale(1); opacity: 1; } }
+@keyframes glowBienvenue { 0%,100% { text-shadow: 0 0 10px rgba(255,255,255,0.3); } 50% { text-shadow: 0 0 25px rgba(255,255,255,0.8); } }
+@keyframes cardHover { 0% { transform: translateY(0); } 100% { transform: translateY(-2px); } }
+@keyframes shimmer { 0% { background-position: -200px 0; } 100% { background-position: 200px 0; } }
+.signin-wrap { min-height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; }
+.signin-box { width: 100%; max-width: 420px; background: #111; border: 1px solid #222; border-radius: 20px; padding: 28px 24px; text-align: center; animation: popIn 0.6s ease; margin: auto; }
+.bienvenue-milieu { text-align: center; margin: 0 auto; animation: bienvenueMilieu 0.8s ease; }
+.bienvenue-milieu h1 { margin: 0; letter-spacing: 2px; font-size: 26px; text-align: center; animation: glowBienvenue 2s infinite; }
+.signin-logo { width: 80px; height: 80px; border-radius: 50%; background: #fff; color: #000; display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight: 700; margin: 0 auto 14px; animation: logoSpin 0.8s ease; }
+.card { border: 1px solid #222; border-radius: 16px; padding: 14px; background: #111; margin-top: 12px; animation: fadeUp 0.4s ease; }
+.card:hover { animation: cardHover 0.3s ease; }
+.btn { display: block; width: 100%; padding: 12px; margin-top: 10px; background: #222; color: #fff; border: none; border-radius: 12px; font-size: 14px; transition: transform 0.2s, filter 0.2s; animation: fadeUp 0.3s ease; }
+.btn:hover { filter: brightness(1.2); }
+.btn:active { transform: scale(0.97); }
+.btn-blanc { background: #fff; color: #000; font-weight: 700; }
+.inp { width: 100%; padding: 12px; margin-top: 10px; background: #222; border: none; border-radius: 10px; color: #fff; font-size: 14px; text-align: center; transition: border 0.2s; }
+.inp:focus { border: 1px solid #fff; }
+.avatar { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; flex-shrink: 0; background: #333; animation: popIn 0.4s ease; }
+/* TASKBAR - ICONES QUE MOI JE CREE EN SVG - PAS DES EMOJI */
+.taskbar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999; background: #0f0f0f; border-top: 1px solid #222; display: flex; padding: 8px 4px; gap: 2px; }
+.taskbar button { flex: 1; background: transparent; color: #888; border: none; padding: 6px 1px; font-size: 10px; display: flex; flex-direction: column; align-items: center; gap: 3px; border-bottom: 2px solid transparent; transition: all 0.2s; }
+.taskbar button.active { color: #fff; border-bottom: 2px solid #fff; animation: bounceBtn 0.4s ease; }
+.taskbar button svg { width: 24px; height: 24px; animation: popIn 0.3s ease; }
+.taskbar button.active svg { transform: scale(1.15); }
+.msg { max-width: 80%; padding: 10px 12px; border-radius: 12px; margin-bottom: 10px; font-size: 14px; line-height: 1.4; animation: slideRight 0.3s ease; }
+.msg.moi { background: #222; margin-left: auto; }
+.msg.admin { background: #1a1a1a; animation: slideLeft 0.3s ease; }
+.icone-choix { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 22px; cursor: pointer; border: 2px solid transparent; animation: popIn 0.3s ease; transition: transform 0.2s; }
+.icone-choix:active { transform: scale(0.9); }
+.icone-choix.sel { border-color: #fff; transform: scale(1.1); }
+.flex { display: flex; gap: 10px; align-items: center; }
+.flex2 { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.flex2 .btn { flex: 1; margin-top: 0; }
+.small { color: #888; font-size: 12px; margin: 6px 0 0; text-align: center; }
+.etape-bar { height: 8px; background: #222; border-radius: 10px; overflow: hidden; margin: 12px 0; }
+.etape-fill { height: 100%; background: #fff; border-radius: 10px; transition: width 0.5s ease; }
+.etape-dots { display: flex; gap: 8px; justify-content: center; margin: 12px 0; }
+.etape-dot { width: 32px; height: 32px; border-radius: 50%; background: #222; color: #888; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+.etape-dot.on { background: #fff; color: #000; animation: pulseDot 1.2s infinite; }
+.etape-dot.done { background: #444; color: #fff; }
+.code-box { display: flex; gap: 8px; justify-content: center; margin-top: 14px; }
+.code-digit { width: 56px; height: 64px; background: #222; border: none; border-radius: 12px; color: #fff; font-size: 28px; font-weight: 700; text-align: center; animation: popIn 0.3s ease; }
+.code-digit:focus { border: 1px solid #fff; }
+h2 { animation: fadeUp 0.4s ease; }
 </style>
 </head>
 <body>
-<div id="signinPage" class="center">
-<div style="width:64px;height:64px;margin:0 auto 14px;border:1px solid #2a2a2a;border-radius:18px;display:flex;align-items:center;justify-content:center;background:#111">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21V12h6v9"/></svg>
-</div>
-<h1>
-SAHAN
-</h1>
-<p>
-Connecte-toi une fois, tu restes connecté.
-</p>
-<div style="border:1px solid #1f1f1f;border-radius:16px;padding:16px;background:#111;text-align:left">
-<input id="pseudoInput" placeholder="Ton pseudo">
-<input id="villeInput" placeholder="Ta ville">
-<button class="btn" onclick="seConnecter()">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-Se connecter
-</button>
+
+<!-- SIGN IN - PAGE TOUTE SEULE AU MILIEU -->
+<div id="signinPage" style="display:block">
+<div class="signin-wrap">
+<div id="etape1" class="page active" style="padding:0;width:100%;display:flex;align-items:center;justify-content:center">
+<div class="signin-box">
+<div class="bienvenue-milieu"><div class="signin-logo">S</div><h1>Bienvenue à SAHINIA</h1><p class="small">Bienvenue au milieu, on commence.</p></div>
+<p class="small">Etape 1 sur 3 - Nom, prénom, ville, téléphone. Obligatoire.</p>
+<div class="etape-dots"><div class="etape-dot on">1</div><div class="etape-dot">2</div><div class="etape-dot">3</div></div>
+<div class="etape-bar"><div class="etape-fill" style="width:33%"></div></div>
+<input class="inp" id="inNom" placeholder="Nom - Obligatoire">
+<input class="inp" id="inPrenom" placeholder="Prénom - Obligatoire">
+<input class="inp" id="inVille" placeholder="Ville - Obligatoire">
+<input class="inp" id="inTel" placeholder="Numéro de téléphone - Obligatoire">
+<button class="btn btn-blanc" onclick="allerEtape2()">Suivant - Etape 2</button>
 </div>
 </div>
-<div id="mainPage" style="display:none">
-<div class="top">
-<div class="logo">
-<div class="logo-icon">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21V12h6v9"/></svg>
-</div>
-<div>
-<b id="titreSite">
-SAHAN
-</b>
-<span>
-OFFICIAL
-</span>
+<div id="etape2" class="page" style="padding:0;width:100%;display:none;align-items:center;justify-content:center">
+<div class="signin-box">
+<div class="bienvenue-milieu"><div class="signin-logo">S</div><h1>Bienvenue à SAHINIA</h1><p class="small">Bienvenue au milieu, étape 2.</p></div>
+<p class="small">Etape 2 sur 3 - Icône. Dion = D, Iosoj = I.</p>
+<div class="etape-dots"><div class="etape-dot done">1</div><div class="etape-dot on">2</div><div class="etape-dot">3</div></div>
+<div class="etape-bar"><div class="etape-fill" style="width:66%"></div></div>
+<p class="small">Ton icône auto : <b id="iconeAuto">-</b></p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center" id="choixIcones"></div>
+<button class="btn" onclick="choisirSansIcone()">Sans icône</button>
+<button class="btn btn-blanc" onclick="allerEtape3()">Suivant - Etape 3 - Code</button>
+<button class="btn" onclick="retourEtape1()">Retour</button>
 </div>
 </div>
-<div class="online">
-<span class="dot">
-</span>
-<span id="onlineCount">
-0 en ligne
-</span>
+<div id="etape3" class="page" style="padding:0;width:100%;display:none;align-items:center;justify-content:center">
+<div class="signin-box">
+<div class="bienvenue-milieu"><div class="signin-logo">S</div><h1>Bienvenue à SAHINIA</h1><p class="small">Bienvenue au milieu, dernière étape.</p></div>
+<p class="small">Etape 3 sur 3 - Entre le code. Le code c est 1111.</p>
+<div class="etape-dots"><div class="etape-dot done">1</div><div class="etape-dot done">2</div><div class="etape-dot on">3</div></div>
+<div class="etape-bar"><div class="etape-fill" style="width:100%"></div></div>
+<div class="code-box">
+<input class="code-digit" id="code1" maxlength="1" inputmode="numeric" oninput="allerCodeSuivant(this, 'code2')">
+<input class="code-digit" id="code2" maxlength="1" inputmode="numeric" oninput="allerCodeSuivant(this, 'code3')">
+<input class="code-digit" id="code3" maxlength="1" inputmode="numeric" oninput="allerCodeSuivant(this, 'code4')">
+<input class="code-digit" id="code4" maxlength="1" inputmode="numeric" oninput="allerCodeSuivant(this, null)">
 </div>
-</div>
-<div class="hero">
-<h1 id="heroTitre">
-Bienvenue sur SAHAN
-</h1>
-<p id="heroSous">
-Fais des missions, gagne des points, échange. Pas de hasard.
-</p>
-<div class="stats">
-<div class="stat">
-<div class="icon-box" style="width:36px;height:36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
-<div>
-<b id="mesPoints">
-0
-</b>
-<span>
-Points
-</span>
-</div>
-</div>
-<div class="stat">
-<div class="icon-box" style="width:36px;height:36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-<div>
-<b id="totalCases">
-0
-</b>
-<span>
-Cases
-</span>
-</div>
-</div>
-<div class="stat">
-<div class="icon-box" style="width:36px;height:36px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
-<div>
-<b id="totalMissions">
-0
-</b>
-<span>
-Missions
-</span>
+<input class="inp" id="inCode" placeholder="Ou tape le code ici - 1111" inputmode="numeric" style="display:none">
+<button class="btn btn-blanc" onclick="verifierCode()">Ouvrir - Aller à Accueil</button>
+<button class="btn" onclick="retourEtape2()">Retour</button>
+<p class="small">Code : 1 1 1 1</p>
 </div>
 </div>
 </div>
 </div>
-<div class="annonce">
-<div class="icon-box">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M3 11l18-5-7 18-2.5-7.5z"/></svg>
+
+<!-- APRES SIGN IN -->
+<div id="mainApp" style="display:none;padding-bottom:76px">
+<div id="page-accueil" class="page">
+<div class="flex"><div class="avatar" id="monAvatar">-</div><div><b id="monNomComplet">-</b><span style="display:block;color:#888;font-size:12px" id="maVilleAffiche">-</span></div></div>
+<div class="card"><b>Mes points</b><p style="font-size:24px;margin:6px 0 0"><span id="mesPointsAffiche">10</span> points</p><p class="small" style="text-align:left">Au début tu as 10 points.</p></div>
+<div class="card"><b>Mes commandes</b><p class="small" style="text-align:left">Combien de commandes : <b id="nbCommandes">0</b></p><p class="small" style="text-align:left" id="pointsSuffisant">-</p></div>
+<div class="card"><b>Promos Admin</b><p class="small" style="text-align:left" id="promoTexte">Pas de promo.</p></div>
+<div class="card"><b>Ce que Admin publie - Ce qui se vend</b><div id="produitsAccueil"></div></div>
 </div>
-<div>
-<b>
-Message admin
-</b>
-<p id="annonceTexte" style="margin:6px 0 0;color:#999;font-size:13px">
-En attente...
-</p>
+<div id="page-commande" class="page">
+<h2>Commande</h2>
+<p class="small" style="text-align:left">Choisis, commande, Admin reçoit ton nom, prénom, ville.</p>
+<div id="listeCommande"></div>
+<div class="card"><b>Mes commandes</b><div id="mesCommandesListe"></div></div>
 </div>
+<div id="page-discussion" class="page">
+<h2>Discussion</h2>
+<p class="small" style="text-align:left">Discussion débloquée. Tu vois Admin, Admin te voit.</p>
+<div class="flex" style="background:#111;border:1px solid #222;border-radius:14px;padding:12px"><div class="avatar">A</div><div><b>Admin SAHINIA</b><span style="display:block;color:#888;font-size:12px">En ligne</span></div></div>
+<div id="messagesDiscussion" style="height:320px;overflow-y:auto;padding:12px;background:#0b0b0b;border-radius:14px;margin-top:12px">Chargement...</div>
+<div style="display:flex;gap:8px;margin-top:10px"><input id="inputDiscussion" class="inp" style="margin:0;flex:1;border-radius:20px;text-align:left" placeholder="Ecris ton message..." onkeydown="if(event.key==='Enter')envoyerMessageDiscussion()"><button class="btn btn-blanc" style="width:48px;margin:0;border-radius:50%;padding:0" onclick="envoyerMessageDiscussion()">></button></div>
+<div class="flex2"><button class="btn" onclick="envoyerLieuDiscussion()">Envoyer lieu</button><button class="btn" onclick="envoyerVoiceDiscussion()">Voice Message</button><button class="btn" onclick="appelerAdmin()">Vocal Call</button></div>
+<input type="file" id="fileDiscussion" accept="image/*,video/*" style="display:none" onchange="envoyerFichierDiscussion(this)">
+<button class="btn" onclick="document.getElementById('fileDiscussion').click()">Envoyer photo / vidéo</button>
 </div>
-<div id="homeView">
-<div style="margin:0 16px 10px;display:flex;justify-content:space-between;align-items:center">
-<b style="display:flex;gap:8px;align-items:center">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-Cases
-</b>
-<span id="casesLabel" style="color:#888;font-size:12px">
-</span>
+<div id="page-iop" class="page">
+<h2>Acheter des points - Cash</h2>
+<p class="small" style="text-align:left">Image créée, pas vraie image. Tu veux acheter par cash, tu viens chez Admin.</p>
+<button class="btn btn-blanc" onclick="demanderAcheterPoints()">Je veux acheter des points par cash</button>
 </div>
-<div id="casesSection">
+<div id="page-theme" class="page">
+<h2>Thème du site</h2>
+<p class="small" style="text-align:left">Noir, Black, Blue, toutes couleurs. Texte blanc quand près du noir, noir quand près du blanc.</p>
+<button class="btn" onclick="changerTheme('noir')">Thème Noir / Black</button>
+<button class="btn" onclick="changerTheme('bleu')">Thème Bleu</button>
+<button class="btn" onclick="changerTheme('blanc')">Thème Blanc</button>
+<button class="btn" onclick="changerTheme('rouge')">Thème Rouge</button>
 </div>
-<div id="emptyCases" class="empty">
-Aucune case. Attends admin.
+<div id="page-profil" class="page">
+<h2>Profil</h2>
+<p class="small" style="text-align:left">Tu peux juste changer nom, prénom, ville, icône.</p>
+<div class="flex"><div class="avatar" id="avatarProfil">-</div><div><b id="nomProfil">-</b><span style="display:block;color:#888;font-size:12px" id="villeProfil">-</span></div></div>
+<input class="inp" id="editNom" placeholder="Nom" style="text-align:left">
+<input class="inp" id="editPrenom" placeholder="Prénom" style="text-align:left">
+<input class="inp" id="editVille" placeholder="Ville" style="text-align:left">
+<button class="btn btn-blanc" onclick="sauvegarderProfil()">Sauvegarder</button>
 </div>
-<div style="margin:18px 16px 10px;display:flex;gap:8px;align-items:center">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-<b>
-Missions du jour
-</b>
+<div id="page-parametres" class="page">
+<h2>Paramètres</h2>
+<button class="btn" onclick="seDeconnecter()">Se déconnecter</button>
+<button class="btn" onclick="contacterProbleme()">Contacter si problème</button>
+<button class="btn" onclick="autreParametre()">Autre truc</button>
 </div>
-<div id="missionsSection">
-</div>
-</div>
-<div id="profilView" style="display:none">
-<div style="margin:0 16px;border:1px solid #1f1f1f;border-radius:16px;padding:16px;background:#111">
-<div style="display:flex;gap:12px;align-items:center">
-<div class="icon-box" style="width:52px;height:52px;border-radius:50%">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
-</div>
-<div>
-<b id="pseudoAffiche" style="font-size:18px">
-Pseudo
-</b>
-<p id="villeAffiche" style="color:#888;font-size:13px;margin:4px 0 0">
-Ville : -
-</p>
-</div>
-</div>
-<p style="color:#888;font-size:12px;margin-top:14px">
-Mes points
-</p>
-<b id="profilPoints" style="font-size:28px">
-0
-</b>
-<button class="btn2" onclick="changerPseudo()">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2 2 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
-Changer pseudo
-</button>
-<button class="btn2" onclick="seDeconnecter()">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg>
-Se déconnecter
-</button>
-</div>
-<div style="margin:16px">
-<b>
-Historique
-</b>
-</div>
-<div id="histo" style="margin:0 16px;border:1px solid #1f1f1f;border-radius:14px;padding:14px;color:#888;font-size:13px">
-Aucun historique
-</div>
-</div>
-<div class="nav">
-<button id="navHome" class="active" onclick="showView('home')">
-<div class="nav-icon">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6v12H3z"/><path d="M9 21V12h6v9"/></svg>
-</div>
+
+<!-- TASKBAR - ICONES QUE MOI JE CREE EN SVG - PAS DES EMOJI -->
+<div class="taskbar">
+<!-- ACCUEIL - Maison que je dessine -->
+<button onclick="ouvrirPage('accueil')" id="tb-accueil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 L12 3 L21 10.5"/><path d="M5 9.5 V21 H19 V9.5"/><path d="M9 21 V14 H15 V21"/></svg>
 Accueil
 </button>
-<button id="navProfil" onclick="showView('profil')">
-<div class="nav-icon">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
-</div>
+<!-- COMMANDE - Boite que je dessine -->
+<button onclick="ouvrirPage('commande')" id="tb-commande">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8 L12 3 L21 8 V16 L12 21 L3 16 V8 Z"/><path d="M3 8 L12 13 L21 8"/><path d="M12 13 V21"/><path d="M7 10.5 L12 13 L17 10.5"/></svg>
+Commande
+</button>
+<!-- DISCUSSION - Bulle que je dessine -->
+<button onclick="ouvrirPage('discussion')" id="tb-discussion">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5 C21 15.5 16.5 18.5 12 18.5 C10.5 18.5 9 18.2 7.5 17.6 L3 19 L4 15 C3.2 13.8 3 12.7 3 11.5 C3 7.5 7.5 4.5 12 4.5 C16.5 4.5 21 7.5 21 11.5 Z"/><circle cx="8" cy="11.5" r="0.9" fill="currentColor" stroke="none"/><circle cx="12" cy="11.5" r="0.9" fill="currentColor" stroke="none"/><circle cx="16" cy="11.5" r="0.9" fill="currentColor" stroke="none"/></svg>
+Discussion
+</button>
+<!-- ACHETER POINTS - Horloge / Points que je dessine -->
+<button onclick="ouvrirPage('iop')" id="tb-iop">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7 V12 L15.5 14.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg>
+Acheter Points
+</button>
+<!-- THEME - Soleil / Couleurs que je dessine -->
+<button onclick="ouvrirPage('theme')" id="tb-theme">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2 V4 M12 20 V22 M4.9 4.9 L6.3 6.3 M17.7 17.7 L19.1 19.1 M2 12 H4 M20 12 H22 M4.9 19.1 L6.3 17.7 M17.7 6.3 L19.1 4.9"/></svg>
+Thème
+</button>
+<!-- PROFIL - Personne que je dessine -->
+<button onclick="ouvrirPage('profil')" id="tb-profil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21 C4 16 7.5 14 12 14 C16.5 14 20 16 20 21"/><circle cx="12" cy="8" r="1" fill="currentColor" stroke="none"/></svg>
 Profil
 </button>
-<button onclick="charger()">
-<div class="nav-icon">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
-</div>
-Actualiser
+<!-- PARAMETRES - Roue que je dessine -->
+<button onclick="ouvrirPage('parametres')" id="tb-parametres">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15 C19.7 14 19.7 13 19.4 12 L21 10.5 L19 7.5 L17 8.5 C16.3 8 15.4 7.6 14.5 7.5 L14 5 H10 L9.5 7.5 C8.6 7.6 7.7 8 7 8.5 L5 7.5 L3 10.5 L4.6 12 C4.3 13 4.3 14 4.6 15 L3 16.5 L5 19.5 L7 18.5 C7.7 19 8.6 19.4 9.5 19.5 L10 22 H14 L14.5 19.5 C15.4 19.4 16.3 19 17 18.5 L19 19.5 L21 16.5 L19.4 15 Z"/></svg>
+Paramètres
 </button>
 </div>
 </div>
-<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js">
-</script>
-<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js">
-</script>
+
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
 <script>
 const firebaseConfig = {
 apiKey: "AIzaSyAqxh28NN-ZGN2xuEX6NL7CKhLRDFtAceQ",
@@ -494,165 +224,250 @@ appId: "1:746300403782:web:1e1282a224179724bcda47"
 };
 firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
-let deviceId = localStorage.getItem('deviceId');
-if (!deviceId) {
-deviceId = 'dev_' + Date.now() + '_' + Math.floor(Math.random() * 99999);
-localStorage.setItem('deviceId', deviceId);
+let monNom = localStorage.getItem('sahanNom') || '';
+let monPrenom = localStorage.getItem('sahanPrenom') || '';
+let maVille = localStorage.getItem('sahanVille') || '';
+let monTel = localStorage.getItem('sahanTel') || '';
+let monIconeCouleur = localStorage.getItem('sahanIconeCouleur') || '#333';
+let mesPoints = parseInt(localStorage.getItem('sahanPoints') || '10');
+if (!localStorage.getItem('sahanPoints')) { localStorage.setItem('sahanPoints', '10'); mesPoints = 10; }
+function lettreIcone() {
+if (monPrenom) return monPrenom.charAt(0).toUpperCase();
+if (monNom) return monNom.charAt(0).toUpperCase();
+return '-';
 }
-let monPseudo = localStorage.getItem('monPseudo') || '';
-let maVille = localStorage.getItem('maVille') || '';
-let mesPoints = parseInt(localStorage.getItem('mesPoints') || '0');
-let histo = JSON.parse(localStorage.getItem('histo') || '[]');
-if (monPseudo) {
-showMain();
+function allerCodeSuivant(input, nextId) {
+if (input.value.length === 1 && nextId) { document.getElementById(nextId).focus(); }
+let code = document.getElementById('code1').value + document.getElementById('code2').value + document.getElementById('code3').value + document.getElementById('code4').value;
+document.getElementById('inCode').value = code;
 }
-function seConnecter() {
-let p = document.getElementById('pseudoInput').value.trim();
-if (!p) {
-return alert('Mets pseudo');
-}
-let v = document.getElementById('villeInput').value.trim();
-localStorage.setItem('monPseudo', p);
-if (v) {
-localStorage.setItem('maVille', v);
-}
-monPseudo = p;
-maVille = v;
-showMain();
-heartbeat();
-}
-function showMain() {
-document.getElementById('signinPage').style.display = 'none';
-document.getElementById('mainPage').style.display = 'block';
-document.getElementById('pseudoAffiche').innerText = monPseudo;
-document.getElementById('villeAffiche').innerText = 'Ville : ' + (maVille || '-');
-document.getElementById('mesPoints').innerText = mesPoints;
-document.getElementById('profilPoints').innerText = mesPoints;
-}
-function changerPseudo() {
-let n = prompt('Nouveau pseudo ?', monPseudo);
-if (n) {
-localStorage.setItem('monPseudo', n);
-location.reload();
-}
-}
-function seDeconnecter() {
-localStorage.removeItem('monPseudo');
-location.reload();
-}
-function showView(v) {
-document.getElementById('homeView').style.display = v === 'home' ? 'block' : 'none';
-document.getElementById('profilView').style.display = v === 'profil' ? 'block' : 'none';
-document.getElementById('navHome').classList.toggle('active', v === 'home');
-document.getElementById('navProfil').classList.toggle('active', v === 'profil');
-if (v === 'profil') {
-afficherHisto();
-}
-}
-function afficherHisto() {
+function allerEtape2() {
+let n = document.getElementById('inNom').value.trim();
+let p = document.getElementById('inPrenom').value.trim();
+let v = document.getElementById('inVille').value.trim();
+let t = document.getElementById('inTel').value.trim();
+if (!n || !p || !v || !t) { alert('Nom, prénom, ville, téléphone - Obligatoire.'); return; }
+localStorage.setItem('sahanNom', n); localStorage.setItem('sahanPrenom', p); localStorage.setItem('sahanVille', v); localStorage.setItem('sahanTel', t);
+monNom = n; monPrenom = p; maVille = v; monTel = t;
+document.getElementById('etape1').style.display = 'none';
+let e2 = document.getElementById('etape2');
+e2.style.display = 'flex';
+e2.classList.add('active');
+e2.style.animation = 'slideRight 0.4s ease';
+document.getElementById('iconeAuto').innerText = lettreIcone() + ' - Dion = D, Iosoj = I';
+let couleurs = ['#333', '#2196f3', '#9c27b0', '#ff9800', '#795548', '#607d8b'];
 let h = '';
-if (!histo.length) {
-h = 'Aucun historique';
+couleurs.forEach(function(c) { h += '<div class="icone-choix" style="background:' + c + '" onclick="choisirCouleurIcone(\'' + c + '\', this)">' + lettreIcone() + '</div>'; });
+document.getElementById('choixIcones').innerHTML = h;
 }
-histo.slice(-10).reverse().forEach(function(x) {
-h += '<div style="border-bottom:1px solid #1f1f1f;padding:8px 0">' + x + '</div>';
-});
-document.getElementById('histo').innerHTML = h;
+function choisirCouleurIcone(c, el) {
+monIconeCouleur = c; localStorage.setItem('sahanIconeCouleur', c);
+document.querySelectorAll('.icone-choix').forEach(function(x) { x.classList.remove('sel'); });
+if (el) el.classList.add('sel');
 }
-function heartbeat() {
-if (!monPseudo) {
-return;
+function choisirSansIcone() { monIconeCouleur = '#333'; localStorage.setItem('sahanIconeCouleur', '#333'); alert('Sans icône - On garde juste la lettre.'); }
+function retourEtape1() {
+document.getElementById('etape2').style.display = 'none';
+let e1 = document.getElementById('etape1');
+e1.style.display = 'flex';
+e1.classList.add('active');
+e1.style.animation = 'slideLeft 0.4s ease';
 }
-db.ref('online/' + deviceId).set({
-pseudo: monPseudo,
-time: Date.now()
-});
-db.ref('online/' + deviceId).onDisconnect().remove();
+function allerEtape3() {
+document.getElementById('etape2').style.display = 'none';
+let e3 = document.getElementById('etape3');
+e3.style.display = 'flex';
+e3.classList.add('active');
+e3.style.animation = 'slideRight 0.4s ease';
+setTimeout(function() { document.getElementById('code1').focus(); }, 300);
 }
-function validerMission(pts, titre) {
-mesPoints += pts;
-localStorage.setItem('mesPoints', mesPoints);
-document.getElementById('mesPoints').innerText = mesPoints;
-document.getElementById('profilPoints').innerText = mesPoints;
-histo.push('Mission : ' + titre + ' +' + pts + ' pts');
-localStorage.setItem('histo', JSON.stringify(histo));
-alert('+' + pts + ' pts');
+function retourEtape2() {
+document.getElementById('etape3').style.display = 'none';
+let e2 = document.getElementById('etape2');
+e2.style.display = 'flex';
+e2.classList.add('active');
+e2.style.animation = 'slideLeft 0.4s ease';
 }
-function demanderCase(titre, points) {
-if (mesPoints < points) {
-alert('Pas assez. Tu as ' + mesPoints + ' / ' + points);
-return;
+function verifierCode() {
+let code = document.getElementById('inCode').value.trim();
+if (!code) { code = document.getElementById('code1').value + document.getElementById('code2').value + document.getElementById('code3').value + document.getElementById('code4').value; }
+if (code !== '1111') { alert('Code faux. Le code c est 1111.'); return; }
+localStorage.setItem('sahanConnecte', 'oui');
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('contacts/' + nomComplet).set({ nom: monNom, prenom: monPrenom, nomComplet: nomComplet, ville: maVille, tel: monTel, iconeLettre: lettreIcone(), iconeCouleur: monIconeCouleur, derniereCommande: Date.now(), statut: 'Nouveau' });
+document.getElementById('signinPage').style.display = 'none';
+document.getElementById('mainApp').style.display = 'block';
+ouvrirPage('accueil');
+chargerAccueil();
+chargerDiscussion();
 }
-mesPoints -= points;
-localStorage.setItem('mesPoints', mesPoints);
-document.getElementById('mesPoints').innerText = mesPoints;
-document.getElementById('profilPoints').innerText = mesPoints;
-histo.push('Echange : ' + titre + ' -' + points + ' pts');
-localStorage.setItem('histo', JSON.stringify(histo));
-db.ref('demandes').push({
-pseudo: monPseudo,
-case: titre,
-points: points,
-date: Date.now()
-});
-alert('Demande envoyée pour ' + titre);
+function ouvrirPage(nom) {
+document.querySelectorAll('#mainApp .page').forEach(function(p) { p.classList.remove('active'); });
+let cible = document.getElementById('page-' + nom);
+if (cible) { cible.classList.add('active'); cible.style.animation = 'fadeUp 0.4s ease'; }
+document.querySelectorAll('.taskbar button').forEach(function(b) { b.classList.remove('active'); });
+let btn = document.getElementById('tb-' + nom);
+if (btn) { btn.classList.add('active'); }
+window.scrollTo(0, 0);
 }
-function charger() {
+function chargerAccueil() {
+let avatar = document.getElementById('monAvatar');
+if (avatar) { avatar.innerText = lettreIcone(); avatar.style.background = monIconeCouleur; }
+let nomEl = document.getElementById('monNomComplet');
+if (nomEl) { nomEl.innerText = monPrenom + ' ' + monNom; }
+let villeEl = document.getElementById('maVilleAffiche');
+if (villeEl) { villeEl.innerText = maVille + ' - ' + monTel; }
+let ptsEl = document.getElementById('mesPointsAffiche');
+if (ptsEl) { ptsEl.innerText = mesPoints; }
+let avP = document.getElementById('avatarProfil');
+if (avP) { avP.innerText = lettreIcone(); avP.style.background = monIconeCouleur; }
+let nomP = document.getElementById('nomProfil');
+if (nomP) { nomP.innerText = monPrenom + ' ' + monNom; }
+let villeP = document.getElementById('villeProfil');
+if (villeP) { villeP.innerText = maVille; }
+let eN = document.getElementById('editNom');
+if (eN) { eN.value = monNom; }
+let eP = document.getElementById('editPrenom');
+if (eP) { eP.value = monPrenom; }
+let eV = document.getElementById('editVille');
+if (eV) { eV.value = maVille; }
 db.ref('site').on('value', function(snap) {
 let d = snap.val() || {};
-if (d.titreSite) {
-document.getElementById('titreSite').innerText = d.titreSite;
-}
-if (d.heroTitre) {
-document.getElementById('heroTitre').innerText = d.heroTitre;
-}
-if (d.heroSous) {
-document.getElementById('heroSous').innerText = d.heroSous;
-}
-document.getElementById('annonceTexte').innerText = d.annonce || 'En attente...';
+let el = document.getElementById('promoTexte');
+if (el) { el.innerText = d.promo || d.annonce || 'Pas de promo.'; }
 });
 db.ref('cases').on('value', function(snap) {
 let data = snap.val() || {};
-let arr = Object.values(data);
-document.getElementById('totalCases').innerText = arr.length;
-document.getElementById('casesLabel').innerText = arr.length + ' cases';
 let h = '';
-arr.forEach(function(c) {
-let img = c.photo ? '<img src="' + c.photo + '">' : '';
-h += '<div class="card">' + img + '<div class="card-body"><h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>' + c.titre + '</h3><p>' + (c.desc || '') + '</p><div style="display:flex;gap:8px;margin-top:10px"><span class="chip">' + c.points + ' pts</span><span class="chip">Stock ' + c.stock + '</span><span class="chip">' + (c.cat || 'Case') + '</span></div><button class="btn" onclick="demanderCase(\'' + c.titre.replace(/\'/g, '') + '\',' + c.points + ')">Echanger ' + c.points + ' pts</button></div></div>';
+let h2 = '';
+Object.keys(data).forEach(function(k) {
+let c = data[k];
+let prixApres = c.points;
+let promoTxt = '';
+if (c.promo) { prixApres = Math.round(c.points * (1 - c.promo / 100)); promoTxt = ' - Promo ' + c.promo + '% - Au lieu de ' + c.points + ' = ' + prixApres + ' pts'; }
+let titreSafe = c.titre.replace(/'/g, '');
+h += '<div style="border:1px solid #222;border-radius:12px;padding:12px;margin-top:10px;background:#0b0b0b"><b>' + c.titre + '</b><p class="small" style="text-align:left">' + (c.desc || '') + ' - ' + c.points + ' pts' + promoTxt + '</p><p class="small" style="text-align:left">' + (mesPoints >= prixApres ? 'Points suffisants' : 'Points pas suffisants - Il te manque ' + (prixApres - mesPoints)) + '</p><button class="btn btn-blanc" onclick="commanderProduit(\'' + titreSafe + '\',' + prixApres + ')">Commander</button></div>';
+h2 += '<div style="border:1px solid #222;border-radius:12px;padding:12px;margin-top:10px;background:#0b0b0b"><b>' + c.titre + '</b><p class="small" style="text-align:left">' + c.points + ' pts</p><button class="btn btn-blanc" onclick="commanderProduit(\'' + titreSafe + '\',' + prixApres + ')">Commander</button></div>';
 });
-document.getElementById('casesSection').innerHTML = h;
-document.getElementById('emptyCases').style.display = arr.length ? 'none' : 'block';
+let pa = document.getElementById('produitsAccueil');
+if (pa) { pa.innerHTML = h || 'Aucun produit. Attends Admin.'; }
+let lc = document.getElementById('listeCommande');
+if (lc) { lc.innerHTML = h2 || 'Aucun produit.'; }
 });
-db.ref('missions').on('value', function(snap) {
+db.ref('demandes').on('value', function(snap) {
 let data = snap.val() || {};
-let arr = Object.values(data);
-document.getElementById('totalMissions').innerText = arr.length;
-let mh = '';
-if (!arr.length) {
-mh = '<div class="empty">Aucune mission</div>';
+let nb = 0;
+let h = '';
+let nomComplet = monPrenom + ' ' + monNom;
+Object.values(data).forEach(function(d) {
+if (d.pseudo !== nomComplet && d.pseudo !== monPrenom) { return; }
+nb++;
+h += '<div style="border:1px solid #222;border-radius:12px;padding:10px;margin-top:8px;background:#0b0b0b"><b>' + d.case + '</b><p class="small" style="text-align:left">' + (d.statut || 'En attente') + '</p></div>';
+});
+let nbEl = document.getElementById('nbCommandes');
+if (nbEl) { nbEl.innerText = nb; }
+let mc = document.getElementById('mesCommandesListe');
+if (mc) { mc.innerHTML = h || 'Aucune commande.'; }
+let ps = document.getElementById('pointsSuffisant');
+if (ps) { ps.innerText = 'Tu as ' + mesPoints + ' points - ' + nb + ' commandes.'; }
+});
 }
-arr.forEach(function(m) {
-mh += '<div class="mission"><div class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><div style="flex:1"><b>' + m.titre + '</b><p>' + (m.desc || '') + '</p></div><div><b>+' + m.points + '</b><br><button class="btn2" style="width:auto;padding:8px 12px" onclick="validerMission(' + m.points + ',\'' + m.titre.replace(/\'/g, '') + '\')">Valider</button></div></div>';
-});
-document.getElementById('missionsSection').innerHTML = mh;
-});
-db.ref('online').on('value', function(snap) {
+function commanderProduit(titre, points) {
+if (mesPoints < points) { alert('Points pas suffisants. Tu as ' + mesPoints + ' / ' + points); return; }
+mesPoints -= points;
+localStorage.setItem('sahanPoints', mesPoints);
+let ptsEl = document.getElementById('mesPointsAffiche');
+if (ptsEl) { ptsEl.innerText = mesPoints; }
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('demandes').push({ pseudo: nomComplet, prenom: monPrenom, nom: monNom, ville: maVille, tel: monTel, case: titre, points: points, statut: 'En attente', date: Date.now() });
+alert('Commande envoyée ! Admin reçoit ton nom, prénom, ville.');
+}
+function chargerDiscussion() {
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('messages/' + nomComplet).on('value', function(snap) {
 let data = snap.val() || {};
-let now = Date.now();
-let count = 0;
-for (let k in data) {
-if (now - data[k].time < 20000) {
-count++;
-}
-}
-document.getElementById('onlineCount').innerText = count + ' en ligne';
+let h = '';
+Object.values(data).forEach(function(m) {
+let classe = (m.de === nomComplet || m.de === monPrenom) ? 'moi' : 'admin';
+h += '<div class="msg ' + classe + '"><b>' + m.de + '</b><br>' + (m.texte || '');
+if (m.photo) { h += '<br><img src="' + m.photo + '" style="width:100%;border-radius:8px;margin-top:8px">'; }
+if (m.video) { h += '<br><video src="' + m.video + '" controls style="width:100%;border-radius:8px;margin-top:8px"></video>'; }
+if (m.localisation) { h += '<br>Lieu : ' + m.localisation; }
+h += '<br><span style="font-size:11px;opacity:0.7">' + new Date(m.date).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}) + '</span></div>';
+});
+let zone = document.getElementById('messagesDiscussion');
+if (zone) { zone.innerHTML = h || 'Aucun message.'; zone.scrollTop = 999999; }
 });
 }
-charger();
-heartbeat();
-setInterval(heartbeat, 10000);
-console.log('SAHAN USER PARTIE 1 AMELIOREE - ICONES CREEES - API FIREBASE OK');
+function envoyerMessageDiscussion() {
+let input = document.getElementById('inputDiscussion');
+let txt = input.value.trim();
+if (!txt) { return; }
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('messages/' + nomComplet).push({ de: nomComplet, pour: 'Admin', texte: txt, date: Date.now() });
+input.value = '';
+}
+function envoyerLieuDiscussion() {
+navigator.geolocation.getCurrentPosition(function(pos) {
+let lien = pos.coords.latitude + ',' + pos.coords.longitude;
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('messages/' + nomComplet).push({ de: nomComplet, pour: 'Admin', texte: 'Mon lieu', localisation: lien, date: Date.now() });
+alert('Lieu envoyé : ' + lien);
+}, function() { alert('Refus lieu'); });
+}
+function envoyerVoiceDiscussion() { alert('Voice Message - Bientôt amélioré.'); }
+function appelerAdmin() { alert('Vocal Call avec Admin.'); window.location.href = 'tel:+41000000000'; }
+function envoyerFichierDiscussion(input) {
+let f = input.files[0];
+if (!f) { return; }
+let r = new FileReader();
+r.onload = function(e) {
+let nomComplet = monPrenom + ' ' + monNom;
+let isVideo = f.type.startsWith('video');
+db.ref('messages/' + nomComplet).push({ de: nomComplet, pour: 'Admin', texte: isVideo ? 'Vidéo envoyée' : 'Photo envoyée', photo: isVideo ? '' : e.target.result, video: isVideo ? e.target.result : '', date: Date.now() });
+alert('Envoyé à Admin !');
+};
+r.readAsDataURL(f);
+}
+function demanderAcheterPoints() {
+let nomComplet = monPrenom + ' ' + monNom;
+db.ref('demandesPoints').push({ pseudo: nomComplet, prenom: monPrenom, nom: monNom, ville: maVille, tel: monTel, statut: 'Veut acheter par cash', date: Date.now() });
+db.ref('messages/' + nomComplet).push({ de: nomComplet, pour: 'Admin', texte: 'Je veux acheter des points par cash. Comment avoir les points ?', date: Date.now() });
+alert('Demande envoyée à Admin.');
+}
+function changerTheme(couleur) {
+if (couleur === 'noir') { document.body.style.background = '#0a0a0a'; document.body.style.color = '#fff'; }
+if (couleur === 'bleu') { document.body.style.background = '#0d47a1'; document.body.style.color = '#fff'; }
+if (couleur === 'blanc') { document.body.style.background = '#f5f5f5'; document.body.style.color = '#000'; }
+if (couleur === 'rouge') { document.body.style.background = '#b71c1c'; document.body.style.color = '#fff'; }
+alert('Thème : ' + couleur);
+}
+function sauvegarderProfil() {
+let n = document.getElementById('editNom').value.trim();
+let p = document.getElementById('editPrenom').value.trim();
+let v = document.getElementById('editVille').value.trim();
+if (!n || !p || !v) { alert('Nom, prénom, ville - Obligatoire.'); return; }
+localStorage.setItem('sahanNom', n); localStorage.setItem('sahanPrenom', p); localStorage.setItem('sahanVille', v);
+monNom = n; monPrenom = p; maVille = v;
+alert('Profil sauvegardé.');
+chargerAccueil();
+}
+function seDeconnecter() { localStorage.removeItem('sahanConnecte'); location.reload(); }
+function contacterProbleme() {
+let pb = prompt('C est quoi le problème ?');
+if (!pb) { return; }
+db.ref('problemes').push({ de: monPrenom + ' ' + monNom, probleme: pb, date: Date.now() });
+alert('Problème envoyé à Admin.');
+}
+function autreParametre() { alert('Autre truc - Dis à Admin.'); }
+if (localStorage.getItem('sahanConnecte') === 'oui' && monNom && monPrenom) {
+document.getElementById('signinPage').style.display = 'none';
+document.getElementById('mainApp').style.display = 'block';
+ouvrirPage('accueil');
+chargerAccueil();
+chargerDiscussion();
+}
+console.log('SAHINIA - TASKBAR ICONES CREEES PAR MOI - ANIMATIONS PARTOUT - OK');
 </script>
 </body>
 </html>
